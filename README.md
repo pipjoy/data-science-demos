@@ -1,6 +1,6 @@
 # E-commerce data exercises and portfolio evidence
 
-**Johaina Chávez** · [Professional portfolio](https://ceachelab.com/johaina) · [LinkedIn](https://www.linkedin.com/in/johaina-chavez-b03b53222/) · chavezjohaina@gmail.com
+**Johaina Chávez** · [Professional portfolio](https://ceachelab.com/johaina) · [LinkedIn](https://www.linkedin.com/in/johaina-chavez-b03b53222/)
 
 ## Start with the documented case
 
